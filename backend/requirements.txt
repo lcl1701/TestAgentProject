@@ -1,0 +1,46 @@
+# FastAPI
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.18
+sse-starlette==2.1.3
+
+# LangChain
+langchain==0.3.14
+langchain-core>=0.3.29
+langchain-community==0.3.14
+langchain-openai==0.3.0
+langchain-text-splitters==0.3.4
+
+# Vector Store
+chromadb==0.5.23
+langchain-chroma==0.2.0
+
+# Embeddings (支持多种embedding模型)
+sentence-transformers==3.3.1
+
+# LLM Providers
+zhipuai==2.1.5.20241204
+dashscope>=1.20.15
+openai==1.58.1
+
+# Document Processing
+pypdf==5.1.0
+python-docx==1.1.2
+unstructured==0.16.12
+markdown==3.7
+
+# Auth & Database
+python-jose[cryptography]==3.5.0
+bcrypt==4.3.0
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# Utilities
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+loguru==0.7.3
+aiofiles==24.1.0
+
+# Export
+openpyxl==3.1.5

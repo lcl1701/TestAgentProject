@@ -1,0 +1,13 @@
+# 依赖和构建产物
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# 其他
+.git/
+.gitignore
+*.md
+run.bat

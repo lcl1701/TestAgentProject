@@ -1,0 +1,45 @@
+# ============================================
+# Docker Compose 编排文件
+# 一键部署前后端服务
+# ============================================
+
+services:
+
+  # ---------- 后端服务 ----------
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: test-agent-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    volumes:
+      # 持久化数据目录（数据库 + 向量库 + 上传文件）
+      - backend_data:/app/data
+    ports:
+      - "8000:8000"
+    networks:
+      - app-network
+
+  # ---------- 前端服务 ----------
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: test-agent-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+volumes:
+  backend_data:
+    driver: local
+
+networks:
+  app-network:
+    driver: bridge

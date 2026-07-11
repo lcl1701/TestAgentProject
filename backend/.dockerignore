@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 数据和环境
+.env
+data/
+*.db
+
+# 其他
+.git/
+.gitignore
+*.md
+run.bat
+run.sh

@@ -1,0 +1,45 @@
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# ========== Node.js ==========
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ========== 数据文件（不提交运行时生成的数据） ==========
+backend/data/app.db
+backend/data/chroma_db/
+backend/data/uploads/
+
+# ========== IDE ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== 日志 ==========
+*.log
+logs/
